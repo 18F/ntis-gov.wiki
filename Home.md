@@ -20,7 +20,6 @@ Put your data to good use. We’ll pair you with experts who will bring insight 
 
 [Let’s talk]
 
-Content
 
 ##Private sector
 
