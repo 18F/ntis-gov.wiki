@@ -10,7 +10,7 @@ We’re building a new bridge between the government and private sector.
 
 Government agencies produce extraordinary amounts of data, but they don’t always know what to do with it. 
 
-When an agency needs help analyzing, publishing, or managing its data, we use a special authority (Joint Venture Authority) to pair them with experts from the private sector. That means agencies get to work side-by-side with universities, nonprofits, and private-industry experts. Together, they brainstorm solutions and bring innovations to life. 
+When a government agency needs help analyzing, publishing, or managing its data, we use a special authority (Joint Venture Authority) to pair them with experts from the private sector. That means agencies work side-by-side with universities, nonprofits, and private-industry professionals. Together, they solve problems and build solutions.
 
 #Partner with us
 
