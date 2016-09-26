@@ -19,7 +19,9 @@ From: https://www.ntis.gov/services/
 
 "In this public-private partnership, we adhere to the highest privacy and security standards: We support only trusted data networks; we follow rigorous privacy and security guidelines."
 
-From: 
+From: https://www.ntis.gov/services/webhosting/
 
+>That's because customers know they can count on us to meet stringent security and reliability standards.
 
+>State-of-the-Art Government Facilities: Secured by biometrics and electronic entry cards.  Protected by external generators to mitigate commercial power failures.  Staffed 24 hours a day, seven days a week, providing you round-the-clock IT support. 
 
