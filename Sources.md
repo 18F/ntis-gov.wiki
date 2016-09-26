@@ -1,4 +1,4 @@
-3 million publications
+### 3 million publications
 
 From NTIS about page: http://www.ntis.gov/about/
 
@@ -6,6 +6,20 @@ From NTIS about page: http://www.ntis.gov/about/
 
 Under NTIS Operations
 >NTIS is located in Alexandria, Virginia. It provides information dissemination of its collection of approximately 3 million U.S. Federal Government technical reports and provides dissemination services for other U.S. Federal Government agencies. NTIS provides a variety of dissemination services for other agencies with the specialized resources, systems, equipment, financial infrastructure and personnel expertise needed to produce and disseminate their information products on a large scale.
+
+###IAA
+
+"All we need to get started is an interagency agreement or a memorandum of understanding."
+
+From: https://www.ntis.gov/services/
+
+>With a simple Memorandum of Agreement or Interagency Agreement, our clients can engage NTIS and our partners to gain access to services associated with the project management, development and operation of data cataloging, capturing, storage, and retrieval, UI data portal design, cloud solutions, cybersecurity, and assistive technologies. Using a collaborative team approach we provide our clients with the next generation in technology, skills, tools and resources to meet each of their specific requirements.
+
+###Security
+
+"In this public-private partnership, we adhere to the highest privacy and security standards: We support only trusted data networks; we follow rigorous privacy and security guidelines."
+
+From: 
 
 
 
